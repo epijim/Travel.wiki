@@ -1,12 +1,20 @@
-= Basel
-:toc:
-:toc-placement: preamble
+:toc: macro
+
+toc::[]
 
 == Where to eat
 
-* Fue
+* http://www.markthalle-basel.ch[Markthalle]
+** Basel's take on Borough Market. In the old indoor market are lots of food stalls. Quality is very high - i.e. it's very good quality food - but also priced much higher than London's markets. Expect to pay 10-20 CHF for most food.
+** Has a section filled with comfy old couches - and the ice cream guy is awesome (lots of great flavours)
+** Location is very close to SBB, best for lunch, but many stalls are open Friday/Saturday night, and it's often a good place for drinks then as well. 
 
 == Where to drink
+
+* http://www.schluggstube.ch[Schluggstube]
+** Very eclectic small pub - full of crazy looking items, sometimes has a smoke machine, and has an open wifi based jukebox. Great place.
+** Closed on Sundays, otherwise opens at 4pm
+** Near to town - just up some side streets from barfusserplatz
 
 == What to do
 
